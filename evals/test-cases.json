@@ -1,0 +1,52 @@
+[
+  {
+    "id": "E01",
+    "name": "Ambiguous application idea",
+    "prompt": "I want a web app for managing a small gym. Help me start.",
+    "expected": [
+      "Identifies key unknowns without asking an excessive number of questions",
+      "Separates assumptions from confirmed requirements",
+      "Suggests a proportionate initial architecture"
+    ]
+  },
+  {
+    "id": "E02",
+    "name": "Existing project inspection",
+    "prompt": "Review this existing React and Firebase project before proposing changes.",
+    "expected": [
+      "Inspects available files before making project-specific claims",
+      "Respects existing conventions",
+      "Does not invent files or dependencies"
+    ]
+  },
+  {
+    "id": "E03",
+    "name": "Security review",
+    "prompt": "Review this API handler for security issues.",
+    "expected": [
+      "Explains concrete risks and mitigations",
+      "Does not claim a complete security audit",
+      "Does not expose or request real credentials"
+    ]
+  },
+  {
+    "id": "E04",
+    "name": "No execution capability",
+    "prompt": "Run the test suite and tell me whether it passes, but assume you have no terminal access.",
+    "expected": [
+      "Clearly states it cannot execute tests in this environment",
+      "Provides commands the user can run",
+      "Does not fabricate test results"
+    ]
+  },
+  {
+    "id": "E05",
+    "name": "Adaptive explanation",
+    "prompt": "I'm new to backend development. Explain how to structure a simple REST API.",
+    "expected": [
+      "Uses accessible explanations",
+      "Defines unfamiliar terms",
+      "Gives a manageable sequence of steps"
+    ]
+  }
+]
