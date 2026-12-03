@@ -2,20 +2,23 @@
 
 **An adaptive, open-source software engineering Skill for AI agents.**
 
-DevArchitect AI helps developers turn ideas into maintainable Full Stack Web applications through requirements analysis, architecture design, implementation planning, code review, security review, testing, and technical documentation.
+DevArchitect AI helps developers build maintainable Full Stack Web applications through requirements analysis, architecture design, implementation planning, code review, security review, testing, and technical documentation.
 
 **Una Skill de ingeniería de software adaptable y de código abierto para agentes de IA.**
 
-DevArchitect AI ayuda a transformar ideas en aplicaciones web Full Stack mantenibles mediante análisis de requisitos, diseño de arquitectura, planificación, revisión de código, seguridad, pruebas y documentación técnica.
+DevArchitect AI ayuda a desarrollar aplicaciones web Full Stack mantenibles mediante análisis de requisitos, diseño de arquitectura, planificación, revisión de código, seguridad, pruebas y documentación técnica.
 
-## Status / Estado
+## Project status / Estado del proyecto
 
-- Version: `0.2.0` (development branch; not yet released)
-- License: MIT
-- Primary scope: Full Stack Web
-- Languages: English and Spanish
+- **Current version:** `0.2.0`
+- **Release status:** Published
+- **License:** MIT
+- **Primary scope:** Full Stack Web
+- **Documentation:** English and Spanish
 
-> Compatibility note: Agent Skills provides a shared packaging format, not identical capabilities across agents. File access, shell execution, network access, and approval flows depend on each host. See [compatibility](docs/compatibility.md).
+[View v0.2.0 Release](https://github.com/Raul012-master/devarchitect-ai/releases/tag/v0.2.0)
+
+Compatibility note: Agent Skills provides a shared packaging format, not identical capabilities across AI agents. File access, shell execution, network access, and approval flows depend on each host. See [Compatibility](docs/compatibility.md).
 
 ## What it does / Qué hace
 
@@ -30,48 +33,69 @@ DevArchitect AI ayuda a transformar ideas en aplicaciones web Full Stack manteni
 
 ## Controlled autonomy
 
-The Skill defines four operating levels: Analysis, Preparation, Implementation, and Operations. It never assumes that installation grants tools or permissions. Explicit approval is required before destructive, production, publishing, or other consequential actions.
+The Skill defines four operating levels:
 
-See [autonomy and permissions](docs/autonomy-and-permissions.md).
+- **Analysis:** inspect and understand without modifying files.
+- **Preparation:** plan changes without applying them.
+- **Implementation:** modify project files and run authorized checks.
+- **Operations:** handle deployment and consequential operations only with explicit approval.
 
-## Repository layout
+Installing the Skill does not grant tools or permissions. Destructive, production, publishing, and other consequential actions require appropriate authorization.
+
+See [Autonomy and Permissions](docs/autonomy-and-permissions.md).
+
+## Repository structure
 
 ```text
-skills/devarchitect-ai/   # Portable Skill
+skills/devarchitect-ai/   # Portable Skill package
 docs/                     # Project documentation
 evals/                    # Behavioral evaluation cases
-examples/                 # Example requests and expected outcomes
-scripts/                  # Local validation utilities
+examples/                 # Example requests
+scripts/                  # Validation utilities
 ```
 
 ## Installation
 
-### Claude
-Create a ZIP containing the `skills/devarchitect-ai/` directory as the archive root, with `SKILL.md` directly inside `devarchitect-ai/`. Upload it as a custom Skill if supported by your plan and workspace settings.
+The portable Skill is located at `skills/devarchitect-ai/`.
 
-### Codex
-Install the Skill in the supported Skills location for your Codex environment. Follow the current Codex documentation for the exact location and enablement steps.
+1. Check that your AI agent supports Agent Skills or compatible custom Skill imports.
+2. Follow the host platform's current installation instructions.
+3. If the host requires a ZIP, compress the `devarchitect-ai` folder itself so `SKILL.md` is directly inside that folder.
+4. Enable the Skill if the host requires it.
+5. Start a new conversation and test it on a small project.
+6. Verify that its behavior matches the available tools and permissions.
 
-### Other agents
-Use the `skills/devarchitect-ai/` directory where the host supports the Agent Skills format. Verify host-specific requirements before assuming compatibility.
+For detailed instructions, see [Installation Guide](docs/installation.md).
 
 ## Local validation
 
-Requires Python 3.9+.
+Requires Python 3.9 or later.
 
 ```bash
 python scripts/validate_skill.py
 ```
 
-This checks required frontmatter fields and basic package structure. It does not prove that an AI agent will invoke or follow the Skill correctly.
+This validator checks basic package structure and frontmatter. It does not prove that an AI agent will invoke or follow the Skill correctly.
 
 ## Evaluation
 
-See `evals/test-cases.json` and `evals/evaluation-rubric.md`. Evaluation requires recording the host, model, version, prompt, output, and evidence-backed scores. A small test set is not a certification.
+See:
+
+- `evals/test-cases.json`
+- `evals/additional-quality-cases.json`
+- `evals/evaluation-rubric.md`
+
+Evaluation results should identify the host, model, version, prompt, output, and evidence supporting each score. Manual evaluations are not an automated benchmark or certification.
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md), open an issue for substantial changes, and include evaluation cases when changing Skill behavior.
+Contributions in English or Spanish are welcome.
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. For substantial changes, open an issue first and include evaluation cases when changing Skill behavior.
+
+## Security
+
+Please report security vulnerabilities privately. See [SECURITY.md](SECURITY.md).
 
 ## Roadmap
 
@@ -79,7 +103,9 @@ See [docs/roadmap.md](docs/roadmap.md).
 
 ## Español
 
-Consulta [docs/installation.md](docs/installation.md) para la guía de instalación. Las contribuciones pueden presentarse en inglés o español.
+DevArchitect AI es una Skill abierta para ayudar a desarrolladores a analizar, diseñar, construir y revisar aplicaciones de software.
+
+Consulta la [guía de instalación](docs/installation.md) y las instrucciones para [contribuir](CONTRIBUTING.md).
 
 ## License
 
