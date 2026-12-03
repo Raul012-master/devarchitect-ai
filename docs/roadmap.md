@@ -7,11 +7,15 @@
 - [x] Initial evaluation cases
 - [x] Basic package validator
 
-## v0.2.0 — Deeper engineering playbooks
-- [ ] Frontend, backend, API, and database playbooks
-- [ ] Framework-specific examples
-- [ ] More security and testing scenarios
-- [ ] Host-specific installation guides verified against current docs
+## v0.2.0 — Reliable engineering and controlled autonomy
+- [x] Evidence-based engineering protocol
+- [x] Security audit protocol and report template
+- [x] Explicit autonomy levels and approval boundaries
+- [x] Verification and honest test reporting protocol
+- [x] Architecture decision records
+- [ ] Validate package and evaluation cases locally
+- [ ] Test behavior on supported agent hosts
+- [ ] Review community feedback before release
 
 ## v0.3.0 — Evaluation and community
 - [ ] Repeatable evaluation harness
@@ -22,4 +26,4 @@
 ## Later
 - [ ] Optional helper scripts
 - [ ] Additional languages and software domains
-- [ ] More agent-host adapters where needed
+- [ ] Additional agent-host adapters where needed
