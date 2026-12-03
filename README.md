@@ -2,16 +2,15 @@
 
 **An adaptive, open-source software engineering Skill for AI agents.**
 
-DevArchitect AI helps developers turn ideas into maintainable Full Stack Web applications through requirements analysis, architecture design, implementation planning, code review, testing strategy, and technical documentation.
+DevArchitect AI helps developers turn ideas into maintainable Full Stack Web applications through requirements analysis, architecture design, implementation planning, code review, security review, testing, and technical documentation.
 
 **Una Skill de ingeniería de software adaptable y de código abierto para agentes de IA.**
 
-DevArchitect AI ayuda a transformar ideas en aplicaciones web Full Stack mantenibles mediante análisis de requisitos, diseño de arquitectura, planificación, revisión de código, estrategia de pruebas y documentación técnica.
+DevArchitect AI ayuda a transformar ideas en aplicaciones web Full Stack mantenibles mediante análisis de requisitos, diseño de arquitectura, planificación, revisión de código, seguridad, pruebas y documentación técnica.
 
 ## Status / Estado
 
-- Version: `0.1.0`
-- Stage: initial core / núcleo inicial
+- Version: `0.2.0` (development branch; not yet released)
 - License: MIT
 - Primary scope: Full Stack Web
 - Languages: English and Spanish
@@ -21,18 +20,25 @@ DevArchitect AI ayuda a transformar ideas en aplicaciones web Full Stack manteni
 ## What it does / Qué hace
 
 1. Analyzes requirements and identifies ambiguity.
-2. Recommends a proportionate architecture and explains trade-offs.
-3. Plans incremental implementation.
-4. Helps implement within the requested scope and existing conventions.
-5. Reviews code for correctness, maintainability, security, and performance.
-6. Designs tests and reports only tests actually executed.
-7. Produces useful technical documentation.
+2. Inspects available project files before making project-specific claims.
+3. Recommends proportionate architecture and explains trade-offs.
+4. Plans incremental implementation.
+5. Helps implement within the requested scope and existing conventions.
+6. Reviews code for correctness, maintainability, security, and performance.
+7. Designs tests and reports only checks actually executed.
+8. Produces technical documentation and architecture decision records.
+
+## Controlled autonomy
+
+The Skill defines four operating levels: Analysis, Preparation, Implementation, and Operations. It never assumes that installation grants tools or permissions. Explicit approval is required before destructive, production, publishing, or other consequential actions.
+
+See [autonomy and permissions](docs/autonomy-and-permissions.md).
 
 ## Repository layout
 
 ```text
 skills/devarchitect-ai/   # Portable Skill
-docs/                     # Bilingual project documentation
+docs/                     # Project documentation
 evals/                    # Behavioral evaluation cases
 examples/                 # Example requests and expected outcomes
 scripts/                  # Local validation utilities
@@ -41,7 +47,7 @@ scripts/                  # Local validation utilities
 ## Installation
 
 ### Claude
-Upload a ZIP containing the `skills/devarchitect-ai/` directory as a custom Skill, if custom Skills are supported by your Claude plan and workspace settings.
+Create a ZIP containing the `skills/devarchitect-ai/` directory as the archive root, with `SKILL.md` directly inside `devarchitect-ai/`. Upload it as a custom Skill if supported by your plan and workspace settings.
 
 ### Codex
 Install the Skill in the supported Skills location for your Codex environment. Follow the current Codex documentation for the exact location and enablement steps.
@@ -59,9 +65,13 @@ python scripts/validate_skill.py
 
 This checks required frontmatter fields and basic package structure. It does not prove that an AI agent will invoke or follow the Skill correctly.
 
+## Evaluation
+
+See `evals/test-cases.json` and `evals/evaluation-rubric.md`. Evaluation requires recording the host, model, version, prompt, output, and evidence-backed scores. A small test set is not a certification.
+
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md), open an issue for substantial changes, and include evaluation cases when changing behavior.
+Read [CONTRIBUTING.md](CONTRIBUTING.md), open an issue for substantial changes, and include evaluation cases when changing Skill behavior.
 
 ## Roadmap
 
@@ -69,7 +79,7 @@ See [docs/roadmap.md](docs/roadmap.md).
 
 ## Español
 
-Consulta [docs/installation.md](docs/installation.md) para la guía de instalación en español. Las contribuciones pueden presentarse en inglés o español.
+Consulta [docs/installation.md](docs/installation.md) para la guía de instalación. Las contribuciones pueden presentarse en inglés o español.
 
 ## License
 

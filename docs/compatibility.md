@@ -1,27 +1,23 @@
 # Compatibility / Compatibilidad
 
-DevArchitect AI uses the open Agent Skills packaging convention. A shared format does not guarantee identical behavior in every host.
+DevArchitect AI uses the Agent Skills packaging convention. A shared format does not guarantee identical behavior in every host.
 
-| Host | Intended support | What to verify |
+| Host | Intended support | Verify before relying on it |
 |---|---|---|
-| Claude | Custom Skill / Agent Skills | Plan, workspace settings, ZIP structure, available tools |
+| Claude | Custom Skill / Agent Skills | Plan and workspace settings, ZIP structure, available tools and permissions |
 | Codex | Agent Skills | Supported installation path, enablement, filesystem and command permissions |
-| Other agents | Conditional | Whether the host supports the format and its metadata conventions |
+| Other agents | Conditional | Format support, metadata conventions, tool availability and permission model |
 
-## Host capability checks
+## Capability matrix
 
-Before performing work, the agent should establish whether it can:
-- Read project files.
-- Write or edit files.
-- Run shell commands.
-- Execute tests and inspect their output.
-- Access the network or external services.
-- Request approval for sensitive operations.
+The host must establish independently whether it can read files, write files, run shell commands, execute tests, access networks, and request approval. A Skill cannot grant these capabilities.
 
-If a capability is unavailable, the agent must provide instructions or a patch instead of pretending the action was completed.
+## Validation status
+
+This repository documents intended compatibility. It does not claim that every release has been behaviorally tested on every host/model combination. Record actual host, model, version, date, test prompts, and results before marking a combination as verified.
 
 ## Español
 
-La convención Agent Skills permite compartir el paquete, pero no garantiza el mismo comportamiento en todos los agentes.
+La convención Agent Skills facilita compartir el paquete, pero no garantiza el mismo comportamiento en todos los agentes. Comprueba las rutas de instalación, permisos, acceso a archivos y terminal, ejecución de pruebas y flujos de aprobación de cada anfitrión.
 
-Antes de trabajar, el agente debe comprobar si puede leer y modificar archivos, ejecutar comandos y pruebas, acceder a la red y solicitar autorización. Si una capacidad no está disponible, debe explicarlo y ofrecer instrucciones o cambios propuestos, sin fingir que realizó la operación.
+La compatibilidad documentada es una intención hasta que se pruebe. Registra agente, modelo, versión, fecha, prompts y resultados antes de marcar una combinación como verificada.
